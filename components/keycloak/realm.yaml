@@ -132,6 +132,11 @@ spec:
         - admin
         - user
       realm-management:
+      - clientScope: roles
+        roles:
+        - view-users
+        - query-groups
+        - query-users
       - client: microcks-app-js
         roles:
         - manage-users
@@ -165,6 +170,7 @@ spec:
       - profile
       - roles
       - email
+      - kc-admin-api
     - clientId: microcks-app
       enabled: true
       bearerOnly: true
