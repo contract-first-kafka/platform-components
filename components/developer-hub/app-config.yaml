@@ -98,6 +98,8 @@ data:
       locations:
         - type: url
           target: ${SOFTWARE_TEMPLATES_CATALOG_URL}
+        - type: url
+          target: ${PLATFORM_TARGET_CATALOG_URL}
 
       rules:
         - allow:

@@ -21,7 +21,7 @@ spec:
       targetRevision: main
       ref: domain
     - repoURL: https://github.com/contract-first-kafka/platform-components.git
-      targetRevision: main
+      targetRevision: workshop-97pml
       ref: platform
   destination:
     server: https://kubernetes.default.svc
