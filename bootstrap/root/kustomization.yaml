@@ -9,7 +9,7 @@ configMapGenerator:
     namespace: openshift-gitops
     literals:
       - PLATFORM_REPO_URL=https://github.com/contract-first-kafka/platform-components.git
-      - PLATFORM_REVISION=main
+      - PLATFORM_REVISION=workshop-8gnkl
 generatorOptions:
   disableNameSuffixHash: true
 replacements:

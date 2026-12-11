@@ -67,9 +67,10 @@ describe('platform service integration contracts', () => {
     expect(appConfig.auth.providers.github).toBeUndefined();
     expect(appConfig.auth.providers.oidc.production.metadataUrl)
       .toBe('PLACEHOLDER_KEYCLOAK_BASE_URL/realms/PLACEHOLDER_KEYCLOAK_REALM/.well-known/openid-configuration');
-    expect(appConfig.catalog.locations).toEqual([{
-      type: 'url', target: 'PLACEHOLDER_SOFTWARE_TEMPLATES_CATALOG_URL',
-    }]);
+    expect(appConfig.catalog.locations).toEqual([
+      {type: 'url', target: 'PLACEHOLDER_SOFTWARE_TEMPLATES_CATALOG_URL'},
+      {type: 'url', target: 'PLACEHOLDER_PLATFORM_TARGET_CATALOG_URL'},
+    ]);
     expect(appConfig.catalog.providers.github.app).toBe('PLACEHOLDER_GITHUB_APP_ID');
     expect(appConfig.kubernetes.clusterLocatorMethods[0].clusters[0]).toMatchObject({
       url: 'https://kubernetes.default.svc',
